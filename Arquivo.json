@@ -1,0 +1,26 @@
+[
+    {
+        "nome": "MIGUEL",
+        "quantidade de partidas": 8,
+        "gols": 16,
+        "media": 2.0
+    },
+    {
+        "nome": "MARIA",
+        "quantidade de partidas": 5,
+        "gols": 15,
+        "media": 3.0
+    },
+    {
+        "nome": "HELOÍSA",
+        "quantidade de partidas": 4,
+        "gols": 20,
+        "media": 5.0
+    },
+    {
+        "nome": "EMANOELLY",
+        "quantidade de partidas": 100,
+        "gols": 10000,
+        "media": 100.0
+    }
+]
